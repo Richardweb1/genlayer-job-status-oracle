@@ -14,7 +14,7 @@ result can be stored.
 - Deployment transaction: [`0x707ebf6d80fb4456437cae86a659db89ed56a8c8707144926486f312bca7830e`](https://explorer-bradbury.genlayer.com/tx/0x707ebf6d80fb4456437cae86a659db89ed56a8c8707144926486f312bca7830e) (`FINALIZED`, `AGREE`, `FINISHED_WITH_RETURN`)
 - Successful CONTRACT_CALL: [`0xbc34ad466fbb340b63989df058bb5271c8789bc317c00fb1024c79620c343b10`](https://explorer-bradbury.genlayer.com/tx/0xbc34ad466fbb340b63989df058bb5271c8789bc317c00fb1024c79620c343b10) (`FINALIZED`, `AGREE`, `FINISHED_WITH_RETURN`)
 - GitHub: pending
-- Live app: pending
+- Live app: https://genlayer-job-status-oracle.vercel.app/
 
 The project is not considered verified until a real contract call reaches
 ACCEPTED with result AGREE and then FINALIZED without an execution revert.
